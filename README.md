@@ -27,4 +27,4 @@ Freiraum zeigt, wo der Speicher deines Mac steckt und was davon weg kann. Der Sc
 
 Found something that contradicts the Trust Sheet? Write to mail@gregoradammyszor.com.
 
-Version 1.1 · Gregor Adam Myszor · [gregoradammyszor.com](https://gregoradammyszor.com)
+Version 1.2 · Gregor Adam Myszor · [gregoradammyszor.com](https://gregoradammyszor.com)

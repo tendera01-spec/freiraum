@@ -1,7 +1,7 @@
 # Freiraum Trust Sheet
 
-**Version 1.1** · file `freiraum.html`
-**SHA-256** `69613f7a6e9f23b1cf91b6205a67fe69cb41d7a4d8f0e40d4ad64db46660e3b4`
+**Version 1.2** · file `freiraum.html`
+**SHA-256** `11970569d07dd41c5f586332701a52c9eab7b4caf5a40aefe206160a7d42d9f0`
 
 Freiraum maps your Mac's storage and shows what you can clear. This sheet lists every commitment Freiraum makes and how you can check each one yourself. Every claim comes with a way to verify it.
 
@@ -106,7 +106,7 @@ No risk is both critical and likely.
 - Accessibility was tested with an automated tool and by keyboard, not yet by a person using a screen reader.
 - The eleven checks were done by the author, not by an independent body.
 - The code has not been independently reviewed yet. Once it is, the reviewer, the date and the findings will be listed here.
-- The checksum is valid for version 1.1 only. Every new version gets a new checksum.
+- The checksum is valid for version 1.2 only. Every new version gets a new checksum.
 
 ## Requirements
 
@@ -114,6 +114,7 @@ A Mac with the Claude desktop app and a Claude account. Freiraum installs from C
 
 ## Changes
 
+- **1.2, 10 December 2026.** The trust ladder in the app shows only the three proofs reached. The two open proofs stay listed on this sheet. The checks above were run on 1.1; 1.2 changes the display only. No change to scanning or to the Trash.
 - **1.1, 29 November 2026.** New mark (Trust Protocol 1.0, self-declared, five proofs). Eleven checks and harm scan on this sheet. Better contrast for grey text, the chart has a name for screen readers, author and contact in the footer. No change to scanning or to the Trash.
 - **1.0, 28 November 2026.** First version.
 

@@ -1,7 +1,7 @@
 # Freiraum Trust Sheet
 
-**Version 1.1** · Datei `freiraum.html`
-**SHA-256** `69613f7a6e9f23b1cf91b6205a67fe69cb41d7a4d8f0e40d4ad64db46660e3b4`
+**Version 1.2** · Datei `freiraum.html`
+**SHA-256** `11970569d07dd41c5f586332701a52c9eab7b4caf5a40aefe206160a7d42d9f0`
 
 Freiraum zeigt, wo der Speicher deines Mac steckt und was davon weg kann. Dieses Blatt listet jede Zusage von Freiraum und wie du sie selbst prüfst. Jede Aussage kommt mit einem Weg, sie nachzuweisen.
 
@@ -106,7 +106,7 @@ Kein Risiko ist zugleich kritisch und wahrscheinlich.
 - Die Barrierefreiheit ist mit einem Prüfwerkzeug und per Tastatur getestet, noch nicht von einem Menschen mit Screenreader.
 - Die elf Prüfungen hat der Autor gemacht, keine unabhängige Stelle.
 - Eine unabhängige Prüfung des Codes steht noch aus. Sobald sie erfolgt ist, stehen Prüfer, Datum und Befund hier.
-- Die Prüfsumme gilt nur für Version 1.1. Jede neue Version bekommt eine neue.
+- Die Prüfsumme gilt nur für Version 1.2. Jede neue Version bekommt eine neue.
 
 ## Voraussetzungen
 
@@ -114,6 +114,7 @@ Ein Mac mit der Claude Desktop-App und ein Claude-Konto. Freiraum wird aus Claud
 
 ## Änderungen
 
+- **1.2, 10. Dezember 2026.** Die Vertrauensleiter in der App zeigt nur noch die drei erreichten Nachweise. Die zwei offenen stehen weiter auf diesem Blatt. Die Prüfungen oben liefen auf 1.1, 1.2 ändert nur die Anzeige. Keine Änderung am Scan oder am Papierkorb.
 - **1.1, 29. November 2026.** Neues Zeichen (Trust Protocol 1.0, Selbsterklärung, fünf Nachweise). Elf Prüfungen und Harm Scan auf diesem Blatt. Mehr Kontrast für graue Schrift, das Diagramm hat einen Namen für Screenreader, Autor und Kontakt in der Fußzeile. Keine Änderung am Scan oder am Papierkorb.
 - **1.0, 28. November 2026.** Erste Fassung.
 
