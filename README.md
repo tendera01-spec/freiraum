@@ -14,7 +14,7 @@ Freiraum is one HTML file that runs as an app inside the Claude desktop app on a
 
 1. Download [`freiraum.html`](freiraum.html).
 2. Check the file: `shasum -a 256 freiraum.html` must match [`freiraum.html.sha256`](freiraum.html.sha256).
-3. In the Claude desktop app, attach the file and ask Claude to publish it as an artifact.
+3. In the Claude desktop app, attach the file and ask Claude: "Publish this file as an artifact and declare the `desktop` capability." Without that capability Freiraum cannot scan.
 4. Open the artifact, choose "Install as app" and allow full access when Freiraum asks.
 
 Opened in a browser, Freiraum shows sample data only.
