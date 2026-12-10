@@ -1,7 +1,7 @@
 # Freiraum Trust Sheet
 
-**Version 1.2** · file `freiraum.html`
-**SHA-256** `11970569d07dd41c5f586332701a52c9eab7b4caf5a40aefe206160a7d42d9f0`
+**Version 1.3** · file `freiraum.html`
+**SHA-256** `17d4786e9fbfc63b2bb7d6e271c85f254bb9268d4dbc347ad51d2d0b635f79d4`
 
 Freiraum maps your Mac's storage and shows what you can clear. This sheet lists every commitment Freiraum makes and how you can check each one yourself. Every claim comes with a way to verify it.
 
@@ -31,7 +31,7 @@ The guard lives in the same file as the rest of the code. It stops mistakes, not
 
 ## Automated test
 
-`tests/` contains an end-to-end test with 68 checks. It simulates the Claude desktop environment, including the macOS privacy lock on the Trash, and clicks through every button: scan, diagram, Show in Finder, the confirmation dialog, Move to Trash, Open Trash, the activity log, language, theme, cancel, restart, and the guard (no false alarms, foreign commands blocked). Run it with `cd tests && npm install && npm test` (needs Google Chrome).
+`tests/` contains an end-to-end test with 71 checks. It simulates the Claude desktop environment, including the macOS privacy lock on the Trash, and clicks through every button: scan, diagram, Show in Finder, the confirmation dialog, Move to Trash, Open Trash, the activity log, language, theme, cancel, restart, and the guard (no false alarms, foreign commands blocked). Run it with `cd tests && npm install && npm test` (needs Google Chrome).
 
 ## What Freiraum writes
 
@@ -62,7 +62,7 @@ Moving items to the Trash happens only after your confirmation (commitment 2).
 
 These can never be moved to the Trash: your home folder itself, `Library`, `Library/Caches`, `Library/Application Support`, `Library/Containers`, `Documents`, `Desktop`, `Downloads`, `Pictures`, `Movies`, `Music`, `.Trash`, `Library/CloudStorage`, `Library/Mobile Documents`, and anything outside your home folder and your temporary folder.
 
-Cloud folders, photo libraries and the Downloads folder as a whole can only be shown in Finder. Deleting a cloud folder would delete it in the cloud too.
+Cloud folders, photo libraries and the Downloads folder as a whole can only be shown in Finder. Nothing inside a synced folder can be moved to the Trash: Dropbox, Google Drive, OneDrive, Box, `Library/CloudStorage`, `Library/Mobile Documents`, and `Desktop` and `Documents` when they sync with iCloud. Deleting there would delete in the cloud too.
 
 ## Trust Protocol 1.0, self-declared
 
@@ -73,7 +73,7 @@ Freiraum 1.1 was checked against Trust Protocol 1.0 on 29 November 2026 by its a
 | | Check | Result | Evidence |
 |---|---|---|---|
 | 1 | Right and current | passes | Sizes come from `du`, every result carries the date and time of the scan. Folders macOS protects are named as missing from the totals. |
-| 2 | Usable and consistent | passes | 68 end-to-end checks click through every button. A failed action reports at the place of the action. |
+| 2 | Usable and consistent | passes | 71 end-to-end checks click through every button. A failed action reports at the place of the action. |
 | 3 | Accessible | passes | axe-core, WCAG 2 A and AA rules: 0 violations on the start screen and the result screen, light and dark. Every control is reachable by keyboard. Found and fixed in 1.1: two contrast values, one chart without a name. |
 | 4 | Fast | passes | The file loads in about 0.1 s. The scan takes one to five minutes, says so before it starts, shows progress and can be cancelled. |
 | 5 | Says what it does not know | passes | "Possible duplicates", "usually", sample data labelled as sample data, protected folders counted and named. |
@@ -106,7 +106,7 @@ No risk is both critical and likely.
 - Accessibility was tested with an automated tool and by keyboard, not yet by a person using a screen reader.
 - The eleven checks were done by the author, not by an independent body.
 - The code has not been independently reviewed yet. Once it is, the reviewer, the date and the findings will be listed here.
-- The checksum is valid for version 1.2 only. Every new version gets a new checksum.
+- The checksum is valid for version 1.3 only. Every new version gets a new checksum.
 
 ## Requirements
 
@@ -114,6 +114,7 @@ A Mac with the Claude desktop app and a Claude account. Freiraum installs from C
 
 ## Changes
 
+- **1.3, 10 December 2026.** Fixes from the first outside review: nothing inside a synced folder can go to the Trash, also iCloud Desktop and Documents. A duplicate's original is no longer offered as a video or an old file at the same time. The test folder is now in the repository, 71 checks. The app says that the eleven checks ran on 1.1.
 - **1.2, 10 December 2026.** The trust ladder in the app shows only the three proofs reached. The two open proofs stay listed on this sheet. The checks above were run on 1.1; 1.2 changes the display only. No change to scanning or to the Trash.
 - **1.1, 29 November 2026.** New mark (Trust Protocol 1.0, self-declared, five proofs). Eleven checks and harm scan on this sheet. Better contrast for grey text, the chart has a name for screen readers, author and contact in the footer. No change to scanning or to the Trash.
 - **1.0, 28 November 2026.** First version.

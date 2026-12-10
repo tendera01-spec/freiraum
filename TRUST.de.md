@@ -1,7 +1,7 @@
 # Freiraum Trust Sheet
 
-**Version 1.2** · Datei `freiraum.html`
-**SHA-256** `11970569d07dd41c5f586332701a52c9eab7b4caf5a40aefe206160a7d42d9f0`
+**Version 1.3** · Datei `freiraum.html`
+**SHA-256** `17d4786e9fbfc63b2bb7d6e271c85f254bb9268d4dbc347ad51d2d0b635f79d4`
 
 Freiraum zeigt, wo der Speicher deines Mac steckt und was davon weg kann. Dieses Blatt listet jede Zusage von Freiraum und wie du sie selbst prüfst. Jede Aussage kommt mit einem Weg, sie nachzuweisen.
 
@@ -31,7 +31,7 @@ Der Wächter steckt in derselben Datei wie der übrige Code. Er stoppt Versehen,
 
 ## Automatischer Test
 
-`tests/` enthält einen Ende-zu-Ende-Test mit 68 Prüfungen. Er simuliert die Desktop-Umgebung von Claude samt der macOS-Datenschutzsperre für den Papierkorb und klickt jede Schaltfläche durch: Scan, Diagramm, Im Finder zeigen, Bestätigungsdialog, In den Papierkorb, Papierkorb öffnen, Protokoll, Sprache, Darstellung, Abbrechen, Neustart und den Wächter (keine Fehlalarme, fremde Befehle blockiert). Ausführen mit `cd tests && npm install && npm test` (braucht Google Chrome).
+`tests/` enthält einen Ende-zu-Ende-Test mit 71 Prüfungen. Er simuliert die Desktop-Umgebung von Claude samt der macOS-Datenschutzsperre für den Papierkorb und klickt jede Schaltfläche durch: Scan, Diagramm, Im Finder zeigen, Bestätigungsdialog, In den Papierkorb, Papierkorb öffnen, Protokoll, Sprache, Darstellung, Abbrechen, Neustart und den Wächter (keine Fehlalarme, fremde Befehle blockiert). Ausführen mit `cd tests && npm install && npm test` (braucht Google Chrome).
 
 ## Was Freiraum schreibt
 
@@ -62,7 +62,7 @@ In den Papierkorb verschoben wird nur nach deiner Bestätigung (Zusage 2).
 
 Diese Orte kommen nie in den Papierkorb: der Benutzerordner selbst, `Library`, `Library/Caches`, `Library/Application Support`, `Library/Containers`, `Documents`, `Desktop`, `Downloads`, `Pictures`, `Movies`, `Music`, `.Trash`, `Library/CloudStorage`, `Library/Mobile Documents` und alles außerhalb von Benutzerordner und temporärem Ordner.
 
-Cloud-Ordner, Foto-Mediatheken und der Downloads-Ordner als Ganzes lassen sich nur im Finder zeigen. Löschen in einem Cloud-Ordner würde auch in der Cloud löschen.
+Cloud-Ordner, Foto-Mediatheken und der Downloads-Ordner als Ganzes lassen sich nur im Finder zeigen. Aus synchronisierten Ordnern kommt nichts in den Papierkorb: Dropbox, Google Drive, OneDrive, Box, `Library/CloudStorage`, `Library/Mobile Documents` sowie `Schreibtisch` und `Dokumente`, wenn sie mit iCloud synchronisieren. Löschen dort würde auch in der Cloud löschen.
 
 ## Trust Protocol 1.0, Selbsterklärung
 
@@ -73,7 +73,7 @@ Freiraum 1.1 wurde am 29. November 2026 von seinem Autor Gregor Adam Myszor gege
 | | Prüfung | Ergebnis | Beleg |
 |---|---|---|---|
 | 1 | Right and current | besteht | Größen stammen aus `du`, jedes Ergebnis trägt Datum und Uhrzeit des Scans. Ordner, die macOS schützt, sind als fehlend benannt. |
-| 2 | Usable and consistent | besteht | 68 Ende-zu-Ende-Prüfungen klicken jede Schaltfläche durch. Ein Fehler erscheint am Ort der Aktion. |
+| 2 | Usable and consistent | besteht | 71 Ende-zu-Ende-Prüfungen klicken jede Schaltfläche durch. Ein Fehler erscheint am Ort der Aktion. |
 | 3 | Accessible | besteht | axe-core, Regeln WCAG 2 A und AA: 0 Verstöße auf Start- und Ergebnisbild, hell und dunkel. Jedes Bedienelement ist per Tastatur erreichbar. In 1.1 gefunden und behoben: zwei Kontrastwerte, ein Diagramm ohne Namen. |
 | 4 | Fast | besteht | Die Datei lädt in etwa 0,1 s. Der Scan dauert eine bis fünf Minuten, sagt das vorher, zeigt den Fortschritt und lässt sich abbrechen. |
 | 5 | Says what it does not know | besteht | "Mögliche Duplikate", "meist", Beispieldaten als Beispieldaten gekennzeichnet, geschützte Ordner gezählt und benannt. |
@@ -106,7 +106,7 @@ Kein Risiko ist zugleich kritisch und wahrscheinlich.
 - Die Barrierefreiheit ist mit einem Prüfwerkzeug und per Tastatur getestet, noch nicht von einem Menschen mit Screenreader.
 - Die elf Prüfungen hat der Autor gemacht, keine unabhängige Stelle.
 - Eine unabhängige Prüfung des Codes steht noch aus. Sobald sie erfolgt ist, stehen Prüfer, Datum und Befund hier.
-- Die Prüfsumme gilt nur für Version 1.2. Jede neue Version bekommt eine neue.
+- Die Prüfsumme gilt nur für Version 1.3. Jede neue Version bekommt eine neue.
 
 ## Voraussetzungen
 
@@ -114,6 +114,7 @@ Ein Mac mit der Claude Desktop-App und ein Claude-Konto. Freiraum wird aus Claud
 
 ## Änderungen
 
+- **1.3, 10. Dezember 2026.** Korrekturen aus der ersten Prüfung von außen: Aus synchronisierten Ordnern kommt nichts in den Papierkorb, auch nicht aus iCloud-Schreibtisch und -Dokumenten. Das Original eines Duplikats erscheint nicht mehr zusätzlich als Video oder als alte Datei. Der Testordner liegt jetzt im Repository, 71 Prüfungen. Die App sagt, dass die elf Prüfungen mit 1.1 liefen.
 - **1.2, 10. Dezember 2026.** Die Vertrauensleiter in der App zeigt nur noch die drei erreichten Nachweise. Die zwei offenen stehen weiter auf diesem Blatt. Die Prüfungen oben liefen auf 1.1, 1.2 ändert nur die Anzeige. Keine Änderung am Scan oder am Papierkorb.
 - **1.1, 29. November 2026.** Neues Zeichen (Trust Protocol 1.0, Selbsterklärung, fünf Nachweise). Elf Prüfungen und Harm Scan auf diesem Blatt. Mehr Kontrast für graue Schrift, das Diagramm hat einen Namen für Screenreader, Autor und Kontakt in der Fußzeile. Keine Änderung am Scan oder am Papierkorb.
 - **1.0, 28. November 2026.** Erste Fassung.
